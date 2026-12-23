@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-racing-green: #0C2922;
+  --color-forest-green: #102F28;
+  --color-charcoal: #1C211F;
+  --color-antique-brass: #A68B5B;
+  --color-brass-ink: #786036;
+  --color-light-brass: #C5AF83;
+  --color-warm-ivory: #F7F5EF;
+  --color-stone-beige: #EAE6DC;
+  --color-pure-white: #FFFFFF;
+  --color-body-text: #404540;
+
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-serif-secondary: var(--font-libre-baskerville), Georgia, serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0C2922;
+  color: #404540;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #F7F5EF;
+  color: #404540;
+  font-family: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: #0C2922;
+  color: #F7F5EF;
+}
+
+/* Architectural 1px brass hairline divider */
+.brass-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(166, 139, 91, 0) 0%,
+    rgba(166, 139, 91, 0.55) 20%,
+    rgba(166, 139, 91, 0.55) 80%,
+    rgba(166, 139, 91, 0) 100%
+  );
+}
+
+.brass-rule-solid {
+  height: 1px;
+  background-color: rgba(166, 139, 91, 0.32);
+}
+
+/* Accessible focus ring in antique brass */
+:focus-visible {
+  outline: 2px solid #A68B5B;
+  outline-offset: 3px;
+}
+
+/* Offset scroll targets for sticky navigation */
+section[id] {
+  scroll-margin-top: 84px;
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none" role="img" aria-label="H.S. Colburn Attorney at Law">
+  <rect width="1200" height="630" fill="#0C2922" />
+  <rect x="36" y="36" width="1128" height="558" stroke="#A68B5B" stroke-width="1.2" opacity="0.45" />
+  <rect x="46" y="46" width="1108" height="538" stroke="#A68B5B" stroke-width="0.6" opacity="0.22" />
+  <g transform="translate(520, 115) scale(1.333)">
+    <rect x="6" y="6" width="108" height="108" stroke="#A68B5B" stroke-width="1.2" opacity="0.6" />
+    <g stroke="#F7F5EF" stroke-linecap="square">
+      <line x1="33" y1="27" x2="33" y2="93" stroke-width="3.2" />
+      <line x1="87" y1="27" x2="87" y2="93" stroke-width="3.2" />
+      <line x1="27" y1="27" x2="39" y2="27" stroke-width="1.6" />
+      <line x1="27" y1="93" x2="39" y2="93" stroke-width="1.6" />
+      <line x1="81" y1="27" x2="93" y2="27" stroke-width="1.6" />
+      <line x1="81" y1="93" x2="93" y2="93" stroke-width="1.6" />
+      <line x1="33" y1="60" x2="87" y2="60" stroke-width="1.5" />
+    </g>
+    <path d="M 80 35.5 C 74.5 28.5 67.8 25.5 59.5 25.5 C 40.5 25.5 25 40.8 25 60 C 25 79.2 40.5 94.5 59.5 94.5 C 68.2 94.5 75.2 91.2 80.5 84.5" stroke="#C5AF83" stroke-width="2.1" fill="none" />
+    <path d="M 69.5 41.5 C 68.5 36.2 64.5 33.5 59.5 33.5 C 53.8 33.5 49.5 36.9 49.5 42 C 49.5 48.2 55.2 50.8 61.2 53.4 C 67.8 56.2 72.5 59.5 72.5 67.2 C 72.5 74.8 66.8 80 58.8 80 C 52.8 80 48.2 76.8 46.8 71.5" stroke="#F7F5EF" stroke-width="3.2" stroke-linecap="round" fill="none" />
+  </g>
+  <line x1="460" y1="312" x2="740" y2="312" stroke="#A68B5B" stroke-width="1" opacity="0.5" />
+  <text x="600" y="376" text-anchor="middle" fill="#F7F5EF" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="400" letter-spacing="10">H.S. COLBURN</text>
+  <text x="600" y="422" text-anchor="middle" fill="#C5AF83" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="8">ATTORNEY AT LAW</text>
+  <text x="600" y="484" text-anchor="middle" fill="#F7F5EF" opacity="0.72" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" letter-spacing="1">Intellectual Property &amp; Business Law</text>
+  <text x="600" y="538" text-anchor="middle" fill="#A68B5B" opacity="0.85" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">FLORIDA BAR ADMISSION 1975  ·  HARVARD LAW SCHOOL 1968</text>
+</svg>

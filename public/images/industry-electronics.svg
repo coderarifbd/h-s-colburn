@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Precision engineered monochrome hardware architectural study">
+  <defs>
+    <radialGradient id="metalGlow" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3A403E" />
+      <stop offset="55%" stop-color="#1E2321" />
+      <stop offset="100%" stop-color="#0E1211" />
+    </radialGradient>
+    <linearGradient id="bevelLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5E1D8" stop-opacity="0.7" />
+      <stop offset="45%" stop-color="#8A8E8B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0C100F" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="lensGlass" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#D4D8D5" stop-opacity="0.32" />
+      <stop offset="40%" stop-color="#142923" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#080B0A" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#metalGlow)" />
+  <!-- Subtle precision architectural grid -->
+  <g stroke="#F7F5EF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="120" y1="0" x2="120" y2="600" />
+    <line x1="680" y1="0" x2="680" y2="600" />
+  </g>
+  <!-- Concentric machined aluminum housing -->
+  <circle cx="400" cy="300" r="228" fill="#171B1A" stroke="url(#bevelLight)" stroke-width="2.5" />
+  <circle cx="400" cy="300" r="206" fill="none" stroke="#EAE6DC" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 5" />
+  <circle cx="400" cy="300" r="188" fill="#121615" stroke="url(#bevelLight)" stroke-width="1.8" />
+  <circle cx="400" cy="300" r="154" fill="#0F1312" stroke="#A68B5B" stroke-opacity="0.32" stroke-width="1.2" />
+  <circle cx="400" cy="300" r="126" fill="url(#lensGlass)" stroke="url(#bevelLight)" stroke-width="1.5" />
+  <circle cx="400" cy="300" r="82" fill="none" stroke="#EAE6DC" stroke-opacity="0.24" stroke-width="0.9" />
+  <circle cx="400" cy="300" r="46" fill="#0A0E0D" stroke="#A68B5B" stroke-opacity="0.4" stroke-width="1" />
+  <!-- Specular optical highlight arcs -->
+  <path d="M 326 232 A 104 104 0 0 1 452 210" stroke="#F7F5EF" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" />
+  <path d="M 352 260 A 64 64 0 0 1 428 244" stroke="#F7F5EF" stroke-opacity="0.22" stroke-width="1.2" stroke-linecap="round" />
+  <!-- Precision alignment ticks -->
+  <g stroke="#C5AF83" stroke-opacity="0.45" stroke-width="1">
+    <line x1="400" y1="54" x2="400" y2="72" />
+    <line x1="400" y1="528" x2="400" y2="546" />
+    <line x1="154" y1="300" x2="172" y2="300" />
+    <line x1="628" y1="300" x2="646" y2="300" />
+  </g>
+</svg>
